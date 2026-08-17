@@ -13,11 +13,32 @@
 </head>
 <body>
 <div class="vtx-app-root">
-  <div class="vtx-box">
-    <p class="vtx-text">Welcome to Vortex!</p>
-    <button class="vtx-button">Click Me to proceed</button>
+  <vtx-box class="header">
+    <vtx-text class="title">Vortex Language Test Workspace</p>
+    <vtx-button onclick="handleLogout()" class="logout-btn">Log Out</button>
   </div>
-</vtx-app<vtx-box</div>
-<thank<div class="vtx-box">
+
+  <vtx-box class="card">
+    <vtx-text class="subtitle">Smart Color Keyboard</p>
+    <p class="vtx-text">Click any key below to trigger the VTX popup message:</p>
+
+    <vtx-box class="keyboard-grid">
+      <vtx-button onclick="triggerPopup('Red Key')" class="key key-red">A</button>
+      <vtx-button onclick="triggerPopup('Green Key')" class="key key-green">B</button>
+      <vtx-button onclick="triggerPopup('Blue Key')" class="key key-blue">C</button>
+      <vtx-button onclick="triggerPopup('Yellow Key')" class="key key-yellow">D</button>
+      <vtx-button onclick="triggerPopup('Purple Key')" class="key key-purple">E</button>
+    </div>
+  </div>
+
+  <vtx-box id="vtx-popup" class="modal-overlay hidden">
+    <vtx-box class="modal-card">
+      <vtx-text class="modal-title">Success!</p>
+      <vtx-text id="popup-text">it work the VTX programming language is work</p>
+      <vtx-button onclick="closePopup()" class="key-green">Close</button>
+    </div>
+  </div>
+</div>
+
 </body>
 </html>
